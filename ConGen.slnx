@@ -1,0 +1,36 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ConGen.ApiGateway/ConGen.ApiGateway.csproj">
+      <BuildDependency Project="src/ConGen.CrossCutting/ConGen.CrossCutting.csproj" />
+      <BuildDependency Project="src/ConGen.Infrastructure/ConGen.Infrastructure.csproj" />
+      <BuildDependency Project="src/ConGen.SharedKernel/ConGen.SharedKernel.csproj" />
+    </Project>
+    <Project Path="src/ConGen.Breeding/ConGen.Breeding.csproj">
+      <BuildDependency Project="src/ConGen.CrossCutting/ConGen.CrossCutting.csproj" />
+      <BuildDependency Project="src/ConGen.Infrastructure/ConGen.Infrastructure.csproj" />
+      <BuildDependency Project="src/ConGen.SharedKernel/ConGen.SharedKernel.csproj" />
+    </Project>
+    <Project Path="src/ConGen.CrossCutting/ConGen.CrossCutting.csproj" />
+    <Project Path="src/ConGen.CryoTanks/ConGen.CryoTanks.csproj">
+      <BuildDependency Project="src/ConGen.CrossCutting/ConGen.CrossCutting.csproj" />
+      <BuildDependency Project="src/ConGen.Infrastructure/ConGen.Infrastructure.csproj" />
+      <BuildDependency Project="src/ConGen.SharedKernel/ConGen.SharedKernel.csproj" />
+    </Project>
+    <Project Path="src/ConGen.Identity/ConGen.Identity.csproj">
+      <BuildDependency Project="src/ConGen.CrossCutting/ConGen.CrossCutting.csproj" />
+      <BuildDependency Project="src/ConGen.Infrastructure/ConGen.Infrastructure.csproj" />
+      <BuildDependency Project="src/ConGen.SharedKernel/ConGen.SharedKernel.csproj" />
+    </Project>
+    <Project Path="src/ConGen.Infrastructure/ConGen.Infrastructure.csproj" />
+    <Project Path="src/ConGen.SharedKernel/ConGen.SharedKernel.csproj" />
+    <Project Path="src/ConGen.Users/ConGen.Users.csproj">
+      <BuildDependency Project="src/ConGen.CrossCutting/ConGen.CrossCutting.csproj" />
+      <BuildDependency Project="src/ConGen.Infrastructure/ConGen.Infrastructure.csproj" />
+      <BuildDependency Project="src/ConGen.SharedKernel/ConGen.SharedKernel.csproj" />
+    </Project>
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ConGen.IntegrationTests/ConGen.IntegrationTests.csproj" />
+    <Project Path="tests/ConGen.UnitTests/ConGen.UnitTests.csproj" />
+  </Folder>
+</Solution>

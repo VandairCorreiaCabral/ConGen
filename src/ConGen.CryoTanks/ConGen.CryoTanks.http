@@ -1,0 +1,6 @@
+@ConGen.CryoTanks_HostAddress = http://localhost:5073
+
+GET {{ConGen.CryoTanks_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
